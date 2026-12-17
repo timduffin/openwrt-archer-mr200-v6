@@ -1,0 +1,4 @@
+/backups/
+/firmware/
+/release/*/*.bin
+.DS_Store
